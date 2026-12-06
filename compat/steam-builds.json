@@ -199,6 +199,15 @@
       "unresolved": 0,
       "checked": "2026-11-25",
       "live": false
+    },
+    {
+      "build": 1796257707,
+      "channel": "publicbeta",
+      "signatures": "1790904859",
+      "resolved": 17,
+      "unresolved": 0,
+      "checked": "2026-12-06",
+      "live": false
     }
   ]
 }
